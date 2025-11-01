@@ -8,8 +8,10 @@ const port = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
-const uri =
-  "mongodb+srv://SimpleDBUser:K9z73e4x6EDYwVOp@fast-cluster.usibdwl.mongodb.net/?appName=Fast-Cluster";
+// const uri =
+//   "mongodb+srv://SimpleDBUser:K9z73e4x6EDYwVOp@fast-cluster.usibdwl.mongodb.net/?appName=Fast-Cluster";
+
+const uri = "mongodb://localhost:27017";
 
 const client = new MongoClient(uri, {
   serverApi: {
